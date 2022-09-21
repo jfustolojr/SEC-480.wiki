@@ -7,9 +7,9 @@ With an open SSH port, we can use the -N flag to prevent remote code execution (
 ssh -N -L 0.0.0.0:<local_port>:<target_ip>:<port_to_attack>* <username>@<target_ip>**
 ```
 
-* This section starts our tunnel
+*This section starts our tunnel
 
-** This is a typical SSH login
+**This is a typical SSH login
 
 We can now attack the port using our loopback or local IP address. (For example, ```curl http://127.0.0.1:<local_port>```)
 ### Reverse Tunnel
@@ -30,7 +30,7 @@ Transfer the public key to our box (preferably copy-pasting, we don't want to le
 ssh -o StrictHostKeyChecking=no -T -R <our_local_port>:localhost:<attacking_port>* <username>@<our_ip>** -i <filename>
 ```
 
-* The tunnel we're creating
+*The tunnel we're creating
 
-** Using the disposable user we created
+**Using the disposable user we created
 
